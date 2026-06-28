@@ -33,7 +33,7 @@ Use this skill when the user wants to:
 - Export or deploy a trained model
 
 ## Core behavior
-When this skill is used, you should:
+When this skill is used, you should
 
 - First understand the current stage of the pipeline
 - If the project is starting fresh, begin with web scraping setup
